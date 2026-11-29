@@ -20,7 +20,7 @@ spec:
 
       containers:
         - name: miniflux
-          image: quay.io/miniflux/miniflux:2.3.5
+          image: quay.io/miniflux/miniflux:2.3.6
           ports:
             - containerPort: 8080
 
