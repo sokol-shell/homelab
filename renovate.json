@@ -1,8 +1,16 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "helpers:pinGitHubActionDigests"],
+  "prHourlyLimit": 0,
+  "prBodyTemplate": "{{{header}}}{{{table}}}{{{warnings}}}{{{notes}}}{{{controls}}}{{{footer}}}",
   "kubernetes": {
     "fileMatch": [
       "\\.yaml$"
     ]
+  },
+  "patch": {
+    "automerge": true,
+    "ignoreTests": true,
+    "minimumReleaseAge": "1 day"
   }
 }
