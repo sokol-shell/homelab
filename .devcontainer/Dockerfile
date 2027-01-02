@@ -1,6 +1,6 @@
 FROM mcr.microsoft.com/devcontainers/base:debian13
 
-COPY --from=jdxcode/mise:2026.12.23 /usr/local/bin/mise /usr/local/bin/
+COPY --from=jdxcode/mise:2027.1.1 /usr/local/bin/mise /usr/local/bin/
 
 # make sure mise is activated in both zsh and bash. Might be overriden by user's dotfiles.
 RUN echo 'eval "$(mise activate bash)"' >> /home/vscode/.bashrc && \
